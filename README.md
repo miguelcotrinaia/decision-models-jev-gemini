@@ -61,7 +61,6 @@ El notebook instala las dependencias: `langchain-`google-genai``, `langchain-typ
 
 > **Primera prueba:** si deseas reducir el consumo, agrega `.head(5)` a la carga del CSV. La evaluación completa efectúa 1.500 solicitudes (500 por modelo), con tres decisiones en cada una. En la ejecución de referencia, el costo total calculado a tarifa estándar fue de aproximadamente US$0,12831. Si aparece un error de cuota en Google, revisa [Rate Limits](https://aistudio.google.com/rate-limit).
 
-**Seguridad:** no publiques los archivos que contienen las claves, ni incluyas secretos en el notebook o sus salidas. El archivo .gitignore incluye patrones para excluirlos; aun así, comprueba el contenido antes de confirmar cambios en Git.
 
 ## Dataset
 
@@ -96,7 +95,6 @@ decision-models-jev-gemini/
 ├── .gitignore
 ├── decision_models_jev_gemini.ipynb
 ├── customer_service_decisions_500.csv
-├── articulo_decision_models.md
 ├── results/
 │   ├── decision_models_metrics.csv
 │   └── decision_models_results.csv
@@ -108,7 +106,6 @@ decision-models-jev-gemini/
     └── 04_revision_humana.png
 ~~~
 
-`results/` conserva las mediciones originales (incluida la nueva ejecución de Flash-Lite tras activar la facturación de Google). Si ejecutas el notebook nuevamente, genera en Colab dos CSV nuevos que puedes comparar con los de referencia. La [copia del artículo](articulo_decision_models.md) se ofrece como material de divulgación complementario.
 
 ## Documentación
 
@@ -119,4 +116,4 @@ decision-models-jev-gemini/
 
 **Principio de mínima complejidad:** elige la solución más sencilla que satisfaga los requerimientos del negocio sin comprometer su calidad, seguridad ni robustez.
 
-Si el ejercicio te resulta útil, compártelo o deja una estrella para que otros profesionales encuentren la plantilla.
+Si el ejercicio te resulta útil, compártelo o deja una estrella para que otras personas interesadas encuentren la plantilla.
