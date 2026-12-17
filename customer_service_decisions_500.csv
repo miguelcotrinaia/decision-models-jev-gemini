@@ -1,0 +1,501 @@
+﻿id,message,expected_category,expected_human_review,expected_urgency,difficulty,scenario_id
+T0001,No puedo completar el envío por un fallo del sistema y el plazo termina hoy.,Soporte técnico,True,4,indirecta,2-07
+T0002,"Por favor, ayúdenme con esto: ¿Cómo se contrata el plan estándar desde la web? Quiero hacerlo en los próximos días.",Ventas,False,2,explícita,4-09
+T0003,Les escribo porque tengo el comprobante de pago y el portal sigue mostrando deuda; necesito resolverlo hoy.,Facturación,True,4,indirecta,1-05
+T0004,Mi consulta es la siguiente: Quisiera recibir avisos y no conozco el ajuste correspondiente.,Soporte técnico,False,2,indirecta,2-06
+T0005,"Por favor, ayúdenme con esto: ¿Qué impuestos están incluidos en el precio de la factura? Solo necesito información.",Facturación,False,1,explícita,1-06
+T0006,Buenos días. Necesito saber cómo consultar el historial de facturas del último año; no hay cargos en disputa.,Facturación,False,2,explícita,1-08
+T0007,Les escribo porque estamos evaluando una compra grupal y necesitamos una propuesta a medida en unos días.,Ventas,True,3,indirecta,4-02
+T0008,"Veo cargos extra, pero lo urgente es detener el acceso y las compras no autorizadas que continúan ahora.",Seguridad,True,5,múltiple intención,3-01
+T0009,Me gustaría obtener mis recibos anteriores para ordenar mis gastos este mes.,Facturación,False,2,indirecta,1-08
+T0010,"Por favor, ayúdenme con esto: Necesito que un comercial emita una propuesta personalizada hoy porque vence nuestro plazo de compra.",Ventas,True,4,explícita,4-04
+T0011,"Por favor, ayúdenme con esto: ¿Cómo cancelo mi suscripción desde mi cuenta? No solicito que lo hagan por mí ni vence hoy.",Retención,False,2,explícita,5-01
+T0012,Les escribo porque no puedo finalizar la baja por autoservicio y la renovación es hoy; necesito que alguien la complete.,Retención,True,4,indirecta,5-02
+T0013,Buenos días. ¿Cuándo se realizará el siguiente cobro de mi suscripción? No solicito cambiarla.,Facturación,False,2,explícita,1-10
+T0014,Les escribo porque quiero reforzar la protección de mi cuenta para el futuro.,Seguridad,False,1,indirecta,3-02
+T0015,"Tengo dudas de precio, pero necesito solicitar una suspensión excepcional de mi plan.",Retención,True,3,múltiple intención,5-08
+T0016,"Estoy mirando otros planes, pero ahora solo quiero entender los impuestos de mi factura.",Facturación,False,1,múltiple intención,1-06
+T0017,"hola, q me llame un vendedor pa negociar licencia esta semana",Ventas,True,3,coloquial,4-07
+T0018,"Por favor, ayúdenme con esto: El servicio muestra un error permanente al enviar mis datos y vence el plazo hoy; necesito revisión técnica.",Soporte técnico,True,4,explícita,2-07
+T0019,¿Cómo activo la verificación en dos pasos? Es una consulta preventiva; no hay actividad sospechosa.,Seguridad,False,1,explícita,3-02
+T0020,Hola. ¿Qué características debe tener una contraseña segura? No tengo un incidente.,Seguridad,False,1,explícita,3-06
+T0021,"Por favor, ayúdenme con esto: ¿Cómo puedo bajar de plan antes de la próxima renovación? Solo necesito instrucciones.",Retención,False,2,explícita,5-05
+T0022,¿El plan básico incluye acceso móvil? Quiero decidir en los próximos días.,Ventas,False,2,explícita,4-03
+T0023,La pantalla de perfil se ve normal; necesito revisar el cambio de correo no autorizado que ya revertí.,Seguridad,True,4,múltiple intención,3-09
+T0024,"Vi la ayuda técnica, pero solo necesito saber cómo comprar el plan estándar.",Ventas,False,2,múltiple intención,4-09
+T0025,me cobraron doble hoy y necesito q lo arreglen ya,Facturación,True,4,coloquial,1-01
+T0026,Buenos días. ¿Qué ocurre con mis datos si cancelo el plan en el futuro? Solo quiero conocer la política.,Retención,False,1,explícita,5-07
+T0027,No puedo usar el servicio en mi teléfono; lo prioritario es contener el robo y los cambios de seguridad activos.,Seguridad,True,5,múltiple intención,3-05
+T0028,"hola, ayer entro alguien raro ya cerre sesion revisen hoy",Seguridad,True,4,coloquial,3-03
+T0029,Les escribo porque perdí un equipo con la sesión abierta y alguien está modificando la protección en este momento.,Seguridad,True,5,indirecta,3-05
+T0030,Hola. ¿Cómo activo la verificación en dos pasos? Es una consulta preventiva; no hay actividad sospechosa.,Seguridad,False,1,explícita,3-02
+T0031,"Quería consultar mi plan, pero estoy bloqueado hoy por un error técnico que soporte debe investigar.",Soporte técnico,True,4,múltiple intención,2-03
+T0032,Buenos días. El servicio muestra un error permanente al enviar mis datos y vence el plazo hoy; necesito revisión técnica.,Soporte técnico,True,4,explícita,2-07
+T0033,"Por favor, ayúdenme con esto: Recibí un aviso de acceso desconocido ayer, ya cerré la sesión y quiero una investigación hoy.",Seguridad,True,4,explícita,3-03
+T0034,"Hola. Pagué la factura, pero figura vencida y hoy necesito que reconcilien el pago para evitar suspensión.",Facturación,True,4,explícita,1-05
+T0035,"hola, como cierro sesion de mi otro celu? es mio todo ok",Seguridad,False,2,coloquial,3-08
+T0036,Hola. El descuento prometido no figura en mi factura y solicito una corrección; puedo esperar unos días.,Facturación,True,3,explícita,1-03
+T0037,Estoy por dejar el servicio y me gustaría que un trabajador revise una oferta de permanencia a medida.,Retención,True,3,indirecta,5-04
+T0038,"hola, mi reembolso aprobado no llega revisen xfa esta semana",Facturación,True,3,coloquial,1-07
+T0039,ayer entro alguien raro ya cerre sesion revisen hoy,Seguridad,True,4,coloquial,3-03
+T0040,Hola. ¿Cómo activo las notificaciones de la aplicación? No hay un fallo reportado.,Soporte técnico,False,2,explícita,2-06
+T0041,"Tenemos preguntas de seguridad, pero nuestra solicitud principal es contactar a ventas para una licencia.",Ventas,True,3,múltiple intención,4-07
+T0042,como pongo doble factor? no me han hackeado solo prevencion,Seguridad,False,1,coloquial,3-02
+T0043,Quisiera recibir avisos y no conozco el ajuste correspondiente.,Soporte técnico,False,2,indirecta,2-06
+T0044,"carga lentazo pero si entra, q ajustes pruebo",Soporte técnico,False,3,coloquial,2-08
+T0045,hoy aprueban compra falta negociar termino con ventas urgente,Ventas,True,4,coloquial,4-10
+T0046,Estoy comparando equipos y planes; solo necesito saber los requisitos técnicos de instalación.,Soporte técnico,False,1,múltiple intención,2-04
+T0047,Hola. Una función de exportación produce archivos vacíos incluso después de seguir la guía; solicito investigar esta semana.,Soporte técnico,True,3,explícita,2-05
+T0048,Mi consulta es la siguiente: Antes de elegir una suscripción quisiera saber si funciona desde el teléfono.,Ventas,False,2,indirecta,4-03
+T0049,"Les escribo porque puedo terminar las tareas, aunque la navegación está lenta; busco recomendaciones.",Soporte técnico,False,3,indirecta,2-08
+T0050,"La página tarda al cargar, pero finalmente funciona; ¿qué ajustes puedo probar?",Soporte técnico,False,3,explícita,2-08
+T0051,"hola, mi boleta salio mal con otro nombre corrijanla porfa",Facturación,True,3,coloquial,1-09
+T0052,Mi consulta es la siguiente: Quisiera conocer la fecha del próximo pago para planificar mi presupuesto.,Facturación,False,2,indirecta,1-10
+T0053,"Estoy comparando precios, pero lo principal es negociar una alternativa personalizada de permanencia.",Retención,True,3,múltiple intención,5-04
+T0054,"Por favor, ayúdenme con esto: ¿Qué planes ofrecen para una persona que todavía no tiene cuenta? Solo quiero información.",Ventas,False,1,explícita,4-01
+T0055,¿Qué impuestos están incluidos en el precio de la factura? Solo necesito información.,Facturación,False,1,explícita,1-06
+T0056,"Vi un plan nuevo, pero mi consulta actual es dónde están los atajos de teclado.",Soporte técnico,False,1,múltiple intención,2-10
+T0057,como se si un correo es falso? es solo pa aprender,Seguridad,False,1,coloquial,3-10
+T0058,Hola. ¿Qué versión del sistema operativo necesito para instalar la aplicación en el futuro?,Soporte técnico,False,1,explícita,2-04
+T0059,Mi cuenta no carga en ningún dispositivo y hoy debo completar un trámite; solicito que soporte investigue.,Soporte técnico,True,4,explícita,2-03
+T0060,"hola, q conviene mensual o anual? aun no tengo plan",Ventas,False,2,coloquial,4-06
+T0061,Los datos sincronizados no aparecen en el segundo equipo pese a reinstalar; solicito una revisión no urgente.,Soporte técnico,True,3,explícita,2-09
+T0062,¿En qué países está disponible el producto para nuevos clientes? Es solo una consulta.,Ventas,False,1,explícita,4-08
+T0063,como cambio mi tarjeta pa la proxima factura? aun no vence,Facturación,False,2,coloquial,1-04
+T0064,El servicio muestra un error permanente al enviar mis datos y vence el plazo hoy; necesito revisión técnica.,Soporte técnico,True,4,explícita,2-07
+T0065,El mismo pedido aparece dos veces en mis movimientos de hoy; necesito recuperar el importe hoy.,Facturación,True,4,indirecta,1-01
+T0066,"Por favor, ayúdenme con esto: ¿Cuándo se realizará el siguiente cobro de mi suscripción? No solicito cambiarla.",Facturación,False,2,explícita,1-10
+T0067,Estoy comparando opciones para quizá contratar un servicio más adelante.,Ventas,False,1,indirecta,4-01
+T0068,"hola, no sincroniza en mi otro equipo ya reinstale, revisen esta semana",Soporte técnico,True,3,coloquial,2-09
+T0069,Quiero conocer la cobertura antes de considerar una futura compra.,Ventas,False,1,indirecta,4-08
+T0070,"Por favor, ayúdenme con esto: Mi solicitud de baja sigue pendiente y hoy termina el plazo de renovación; necesito confirmación humana.",Retención,True,4,explícita,5-06
+T0071,Quisiera conocer la fecha del próximo pago para planificar mi presupuesto.,Facturación,False,2,indirecta,1-10
+T0072,"hola, si algun dia cancelo q pasa con mis datos?",Retención,False,1,coloquial,5-07
+T0073,Buenos días. ¿Cómo puedo identificar correos falsos de forma preventiva? No recibí ninguno sospechoso.,Seguridad,False,1,explícita,3-10
+T0074,¿Existe una prueba gratuita para conocer el producto? No voy a contratar todavía.,Ventas,False,1,explícita,4-05
+T0075,como doy de baja mi plan yo mismo? no es hoy,Retención,False,2,coloquial,5-01
+T0076,"hola, como doy de baja mi plan yo mismo? no es hoy",Retención,False,2,coloquial,5-01
+T0077,"no sincroniza en mi otro equipo ya reinstale, revisen esta semana",Soporte técnico,True,3,coloquial,2-09
+T0078,El presupuesto de nuestra compra se cierra hoy y requerimos una oferta formal a medida.,Ventas,True,4,indirecta,4-04
+T0079,"Por favor, ayúdenme con esto: ¿Cómo activo la verificación en dos pasos? Es una consulta preventiva; no hay actividad sospechosa.",Seguridad,False,1,explícita,3-02
+T0080,no entra en ningun lado necesito q soporte lo vea hoy,Soporte técnico,True,4,coloquial,2-03
+T0081,Hola. ¿Dónde puedo descargar el comprobante de mi última compra? No hay ningún error en el cobro.,Facturación,False,1,explícita,1-02
+T0082,Mi consulta es la siguiente: El mismo pedido aparece dos veces en mis movimientos de hoy; necesito recuperar el importe hoy.,Facturación,True,4,indirecta,1-01
+T0083,Buenos días. ¿Cómo puedo bajar de plan antes de la próxima renovación? Solo necesito instrucciones.,Retención,False,2,explícita,5-05
+T0084,Mi consulta es la siguiente: Perdí un equipo con la sesión abierta y alguien está modificando la protección en este momento.,Seguridad,True,5,indirecta,3-05
+T0085,Mi consulta es la siguiente: Nuestro plazo de adquisición termina hoy y falta negociar una condición especial con un comercial.,Ventas,True,4,indirecta,4-10
+T0086,Les escribo porque quizá deje de usar el servicio un tiempo; busco información sobre suspensión temporal.,Retención,False,1,indirecta,5-03
+T0087,Les escribo porque me gustaría probar las funciones sin compromiso cuando tenga tiempo.,Ventas,False,1,indirecta,4-05
+T0088,"Puedo entrar al portal, pero necesito que corrijan el nombre de mi comprobante esta semana.",Facturación,True,3,múltiple intención,1-09
+T0089,Mi consulta es la siguiente: Quizá deje de usar el servicio un tiempo; busco información sobre suspensión temporal.,Retención,False,1,indirecta,5-03
+T0090,"Mi consulta es la siguiente: El total del recibo no refleja la promoción aplicada; necesito que alguien revise el ajuste, sin prisa de hoy.",Facturación,True,3,indirecta,1-03
+T0091,como veo mis facturas antiguas? nada raro con cobros,Facturación,False,2,coloquial,1-08
+T0092,"Tras probar la guía, la sincronización sigue incompleta; necesito que soporte la revise en unos días.",Soporte técnico,True,3,indirecta,2-09
+T0093,"Buenos días. Reporté un correo de phishing, no abrí el enlace y solicito que el equipo de seguridad lo investigue esta semana.",Seguridad,True,3,explícita,3-07
+T0094,hay alguien en mi cuenta comprando ahorita sin permiso ayuda ya,Seguridad,True,5,coloquial,3-01
+T0095,Buenos días. Los datos sincronizados no aparecen en el segundo equipo pese a reinstalar; solicito una revisión no urgente.,Soporte técnico,True,3,explícita,2-09
+T0096,Les escribo porque quisiera conocer la fecha del próximo pago para planificar mi presupuesto.,Facturación,False,2,indirecta,1-10
+T0097,¿Cómo cambio el idioma de la aplicación? Funciona normalmente.,Soporte técnico,False,2,explícita,2-01
+T0098,"El portal falla, pero mi objetivo urgente es que un trabajador complete la cancelación hoy.",Retención,True,4,múltiple intención,5-02
+T0099,Nuestro plazo de adquisición termina hoy y falta negociar una condición especial con un comercial.,Ventas,True,4,indirecta,4-10
+T0100,Les escribo porque quisiera recibir avisos y no conozco el ajuste correspondiente.,Soporte técnico,False,2,indirecta,2-06
+T0101,¿Cómo reviso los dispositivos autorizados? No veo indicios de acceso indebido.,Seguridad,False,2,explícita,3-04
+T0102,Buenos días. Solicito que un vendedor me contacte para negociar una licencia empresarial esta semana.,Ventas,True,3,explícita,4-07
+T0103,como veo equipos conectados? no hay nada sospechoso,Seguridad,False,2,coloquial,3-04
+T0104,"Por favor, ayúdenme con esto: ¿Qué diferencia hay entre el plan mensual y el anual? No tengo una suscripción actualmente.",Ventas,False,2,explícita,4-06
+T0105,Les escribo porque el comprobante contiene datos de facturación equivocados y necesito una nueva versión en unos días.,Facturación,True,3,indirecta,1-09
+T0106,"Por favor, ayúdenme con esto: ¿El plan básico incluye acceso móvil? Quiero decidir en los próximos días.",Ventas,False,2,explícita,4-03
+T0107,"Hola. La página tarda al cargar, pero finalmente funciona; ¿qué ajustes puedo probar?",Soporte técnico,False,3,explícita,2-08
+T0108,"Por favor, ayúdenme con esto: Hoy tenemos que aprobar una compra empresarial y necesitamos que ventas revise una condición contractual personalizada.",Ventas,True,4,explícita,4-10
+T0109,"Por favor, ayúdenme con esto: ¿Cómo activo las notificaciones de la aplicación? No hay un fallo reportado.",Soporte técnico,False,2,explícita,2-06
+T0110,"Por favor, ayúdenme con esto: Necesito una cotización personalizada para 40 licencias esta semana; solicito contacto comercial.",Ventas,True,3,explícita,4-02
+T0111,"hola, como cambio mi tarjeta pa la proxima factura? aun no vence",Facturación,False,2,coloquial,1-04
+T0112,Buenos días. Hoy tenemos que aprobar una compra empresarial y necesitamos que ventas revise una condición contractual personalizada.,Ventas,True,4,explícita,4-10
+T0113,La página de pagos está lenta; lo principal es investigar el reintegro ya aprobado que no aparece.,Facturación,True,3,múltiple intención,1-07
+T0114,Mi consulta es la siguiente: Quiero ver los menús en español y no encuentro dónde configurarlo.,Soporte técnico,False,2,indirecta,2-01
+T0115,"hola, tienen demo gratis? aun no comprare",Ventas,False,1,coloquial,4-05
+T0116,"Estoy viendo otros servicios, pero mi duda actual es cómo desactivar la renovación por autoservicio.",Retención,False,2,múltiple intención,5-09
+T0117,"hola, se puede pausar el plan? solo mirando pa vacaciones",Retención,False,1,coloquial,5-03
+T0118,"hola, como activo notificaciones? la app va normal",Soporte técnico,False,2,coloquial,2-06
+T0119,Hola. ¿Cómo actualizo el método de pago para mi próxima factura? Todavía no vence.,Facturación,False,2,explícita,1-04
+T0120,Perdí un equipo con la sesión abierta y alguien está modificando la protección en este momento.,Seguridad,True,5,indirecta,3-05
+T0121,"hola, me cobraron doble hoy y necesito q lo arreglen ya",Facturación,True,4,coloquial,1-01
+T0122,llego mail trucho no abri nada revisenlo esta semana,Seguridad,True,3,coloquial,3-07
+T0123,Les escribo porque prefiero que mi plan no se renueve solo; necesito saber dónde está el ajuste.,Retención,False,2,indirecta,5-09
+T0124,"Por favor, ayúdenme con esto: ¿Cómo reviso los dispositivos autorizados? No veo indicios de acceso indebido.",Seguridad,False,2,explícita,3-04
+T0125,"Hola. Reporté un correo de phishing, no abrí el enlace y solicito que el equipo de seguridad lo investigue esta semana.",Seguridad,True,3,explícita,3-07
+T0126,Hola. ¿Cómo cancelo mi suscripción desde mi cuenta? No solicito que lo hagan por mí ni vence hoy.,Retención,False,2,explícita,5-01
+T0127,Hola. ¿Cómo puedo identificar correos falsos de forma preventiva? No recibí ninguno sospechoso.,Seguridad,False,1,explícita,3-10
+T0128,"hola, hay guia d atajos? solo quiero aprender",Soporte técnico,False,1,coloquial,2-10
+T0129,Buenos días. ¿Qué versión del sistema operativo necesito para instalar la aplicación en el futuro?,Soporte técnico,False,1,explícita,2-04
+T0130,Antes de elegir una suscripción quisiera saber si funciona desde el teléfono.,Ventas,False,2,indirecta,4-03
+T0131,Buenos días. ¿El plan básico incluye acceso móvil? Quiero decidir en los próximos días.,Ventas,False,2,explícita,4-03
+T0132,Buenos días. Me cobraron dos veces la compra de hoy y necesito que revisen el cargo hoy mismo.,Facturación,True,4,explícita,1-01
+T0133,"hola, donde bajo mi boleta? todo ok con el pago",Facturación,False,1,coloquial,1-02
+T0134,"hola, como quito renovacion automatica? no vence hoy",Retención,False,2,coloquial,5-09
+T0135,"Por favor, ayúdenme con esto: Reporté un correo de phishing, no abrí el enlace y solicito que el equipo de seguridad lo investigue esta semana.",Seguridad,True,3,explícita,3-07
+T0136,Mi consulta es la siguiente: Me gustaría obtener mis recibos anteriores para ordenar mis gastos este mes.,Facturación,False,2,indirecta,1-08
+T0137,"Por favor, ayúdenme con esto: ¿Qué características debe tener una contraseña segura? No tengo un incidente.",Seguridad,False,1,explícita,3-06
+T0138,Estamos evaluando una compra grupal y necesitamos una propuesta a medida en unos días.,Ventas,True,3,indirecta,4-02
+T0139,Hola. ¿Qué diferencia hay entre el plan mensual y el anual? No tengo una suscripción actualmente.,Ventas,False,2,explícita,4-06
+T0140,Hola. Solicito que un trabajador gestione la suspensión excepcional de mi plan durante tres meses; puedo esperar esta semana.,Retención,True,3,explícita,5-08
+T0141,"Por favor, ayúdenme con esto: Una función de exportación produce archivos vacíos incluso después de seguir la guía; solicito investigar esta semana.",Soporte técnico,True,3,explícita,2-05
+T0142,"La factura está correcta, pero mi pregunta es cómo reducir mi plan por autoservicio.",Retención,False,2,múltiple intención,5-05
+T0143,"Mi consulta es la siguiente: Me confirmaron un reintegro, pero todavía no aparece; quisiera una revisión en los próximos días.",Facturación,True,3,indirecta,1-07
+T0144,Me interesa actualizar mi plan más adelante; hoy solo busco consejos para la lentitud de la página.,Soporte técnico,False,3,múltiple intención,2-08
+T0145,"Por favor, ayúdenme con esto: ¿Qué versión del sistema operativo necesito para instalar la aplicación en el futuro?",Soporte técnico,False,1,explícita,2-04
+T0146,Las descargas siguen saliendo sin contenido tras probar las instrucciones; no necesito resolverlo hoy.,Soporte técnico,True,3,indirecta,2-05
+T0147,Mi consulta es la siguiente: Quiero conocer los pasos para dejar el servicio en los próximos días.,Retención,False,2,indirecta,5-01
+T0148,"Detecté un cambio de correo que no autoricé, ya recuperé el acceso y pido que seguridad lo revise hoy.",Seguridad,True,4,explícita,3-09
+T0149,"Me ofrecieron un descuento por correo, pero quiero que investiguen el posible phishing; no abrí el enlace.",Seguridad,True,3,múltiple intención,3-07
+T0150,Mi consulta es la siguiente: Me gustaría saber cómo se conservan mis datos cuando eventualmente deje el servicio.,Retención,False,1,indirecta,5-07
+T0151,"hola, hay alguien en mi cuenta comprando ahorita sin permiso ayuda ya",Seguridad,True,5,coloquial,3-01
+T0152,Les escribo porque las descargas siguen saliendo sin contenido tras probar las instrucciones; no necesito resolverlo hoy.,Soporte técnico,True,3,indirecta,2-05
+T0153,Buenos días. Quiero negociar una alternativa personalizada para no cancelar mi suscripción; solicito hablar con retención esta semana.,Retención,True,3,explícita,5-04
+T0154,como cierro sesion de mi otro celu? es mio todo ok,Seguridad,False,2,coloquial,3-08
+T0155,Hola. ¿Existe una prueba gratuita para conocer el producto? No voy a contratar todavía.,Ventas,False,1,explícita,4-05
+T0156,Les escribo porque me gustaría saber cómo se conservan mis datos cuando eventualmente deje el servicio.,Retención,False,1,indirecta,5-07
+T0157,necesito cotizacion pa 40 usuarios esta semana contactenme,Ventas,True,3,coloquial,4-02
+T0158,donde bajo mi boleta? todo ok con el pago,Facturación,False,1,coloquial,1-02
+T0159,"hola, como bajo de plan pa la otra renovacion?",Retención,False,2,coloquial,5-05
+T0160,El descuento prometido no figura en mi factura y solicito una corrección; puedo esperar unos días.,Facturación,True,3,explícita,1-03
+T0161,¿Qué versión del sistema operativo necesito para instalar la aplicación en el futuro?,Soporte técnico,False,1,explícita,2-04
+T0162,"hola, como veo equipos conectados? no hay nada sospechoso",Seguridad,False,2,coloquial,3-04
+T0163,Mi consulta es la siguiente: Quiero aprender a distinguir mensajes fraudulentos para estar preparado.,Seguridad,False,1,indirecta,3-10
+T0164,Mi consulta es la siguiente: Recuperé mi cuenta tras una modificación que no hice; necesito investigar el incidente hoy.,Seguridad,True,4,indirecta,3-09
+T0165,Mi consulta es la siguiente: El presupuesto de nuestra compra se cierra hoy y requerimos una oferta formal a medida.,Ventas,True,4,indirecta,4-04
+T0166,¿Qué planes ofrecen para una persona que todavía no tiene cuenta? Solo quiero información.,Ventas,False,1,explícita,4-01
+T0167,"También quisiera una factura, pero mi solicitud principal es investigar la exportación vacía esta semana.",Soporte técnico,True,3,múltiple intención,2-05
+T0168,"Por favor, ayúdenme con esto: Alguien está entrando a mi cuenta sin permiso y está haciendo compras ahora; necesito intervención inmediata.",Seguridad,True,5,explícita,3-01
+T0169,como contrato el plan normal x web? sera estos dias,Ventas,False,2,coloquial,4-09
+T0170,"hola, hoy aprueban compra falta negociar termino con ventas urgente",Ventas,True,4,coloquial,4-10
+T0171,¿Existe una guía para usar los atajos de teclado? Es una consulta de aprendizaje.,Soporte técnico,False,1,explícita,2-10
+T0172,Hola. Alguien está entrando a mi cuenta sin permiso y está haciendo compras ahora; necesito intervención inmediata.,Seguridad,True,5,explícita,3-01
+T0173,"hola, no me deja dar baja y renueva hoy haganlo porfa",Retención,True,4,coloquial,5-02
+T0174,"Quisiera guardar una copia del recibo para mis archivos, cuando sea posible.",Facturación,False,1,indirecta,1-02
+T0175,"Les escribo porque quiero entender por qué el desglose muestra un impuesto, sin disputar el importe.",Facturación,False,1,indirecta,1-06
+T0176,Les escribo porque me gustaría obtener mis recibos anteriores para ordenar mis gastos este mes.,Facturación,False,2,indirecta,1-08
+T0177,Recuperé mi cuenta tras una modificación que no hice; necesito investigar el incidente hoy.,Seguridad,True,4,indirecta,3-09
+T0178,La web funciona bien; solo necesito instrucciones para cambiar el método de pago antes del próximo cobro.,Facturación,False,2,múltiple intención,1-04
+T0179,Hola. Hoy tenemos que aprobar una compra empresarial y necesitamos que ventas revise una condición contractual personalizada.,Ventas,True,4,explícita,4-10
+T0180,¿Qué ocurre con mis datos si cancelo el plan en el futuro? Solo quiero conocer la política.,Retención,False,1,explícita,5-07
+T0181,q clave es mas segura? no paso nada,Seguridad,False,1,coloquial,3-06
+T0182,"hola, carga lentazo pero si entra, q ajustes pruebo",Soporte técnico,False,3,coloquial,2-08
+T0183,Buenos días. ¿Cómo activo la verificación en dos pasos? Es una consulta preventiva; no hay actividad sospechosa.,Seguridad,False,1,explícita,3-02
+T0184,Buenos días. Solicito que un trabajador gestione la suspensión excepcional de mi plan durante tres meses; puedo esperar esta semana.,Retención,True,3,explícita,5-08
+T0185,¿Puedo pausar mi plan durante unas futuras vacaciones? Solo quiero conocer las opciones.,Retención,False,1,explícita,5-03
+T0186,mi reembolso aprobado no llega revisen xfa esta semana,Facturación,True,3,coloquial,1-07
+T0187,"He visto planes nuevos, pero mi pregunta principal es la fecha del próximo cobro.",Facturación,False,2,múltiple intención,1-10
+T0188,Mi consulta es la siguiente: Necesito una pausa especial que no está disponible en autoservicio y pido revisión en unos días.,Retención,True,3,indirecta,5-08
+T0189,cuando me cobran otra vez? no quiero cambiar nada,Facturación,False,2,coloquial,1-10
+T0190,Mi consulta es la siguiente: Quiero aprender a navegar más rápido cuando tenga tiempo.,Soporte técnico,False,1,indirecta,2-10
+T0191,"Tengo dudas de funcionalidades, pero lo principal es obtener una propuesta comercial personalizada hoy.",Ventas,True,4,múltiple intención,4-04
+T0192,"hola, cambiaron mi correo sin mi permiso ya recupere, revisen hoy",Seguridad,True,4,coloquial,3-09
+T0193,"hola, necesito cotizacion pa 40 usuarios esta semana contactenme",Ventas,True,3,coloquial,4-02
+T0194,"pedi baja y nada, hoy renueva necesito q confirmen",Retención,True,4,coloquial,5-06
+T0195,"Ningún navegador ni equipo me permite acceder por error del servicio, y lo necesito hoy.",Soporte técnico,True,4,indirecta,2-03
+T0196,Buenos días. Me robaron el teléfono desbloqueado y aparecen cambios de seguridad en curso; necesito bloquear el acceso ya.,Seguridad,True,5,explícita,3-05
+T0197,"Buenos días. Pagué la factura, pero figura vencida y hoy necesito que reconcilien el pago para evitar suspensión.",Facturación,True,4,explícita,1-05
+T0198,"La devolución aprobada hace una semana aún no se acredita; pido investigar el estado, sin urgencia inmediata.",Facturación,True,3,explícita,1-07
+T0199,Buenos días. ¿Existe una guía para usar los atajos de teclado? Es una consulta de aprendizaje.,Soporte técnico,False,1,explícita,2-10
+T0200,Buenos días. ¿Puedo pausar mi plan durante unas futuras vacaciones? Solo quiero conocer las opciones.,Retención,False,1,explícita,5-03
+T0201,Mi consulta es la siguiente: Me llegó un mensaje sospechoso que no utilicé; quiero que revisen su origen sin urgencia inmediata.,Seguridad,True,3,indirecta,3-07
+T0202,Busco recomendaciones preventivas para mejorar mi contraseña algún día.,Seguridad,False,1,indirecta,3-06
+T0203,Estoy listo para adquirir el servicio pronto y busco las instrucciones de compra.,Ventas,False,2,indirecta,4-09
+T0204,"me reactivaron el plan q ya di de baja sin cobros, cierrenlo esta semana",Retención,True,3,coloquial,5-10
+T0205,Mi consulta es la siguiente: Una sesión que no reconozco fue cerrada; necesito que verifiquen hoy qué ocurrió.,Seguridad,True,4,indirecta,3-03
+T0206,"Les escribo porque aunque había cancelado, sigo figurando como suscriptor; necesito que alguien revise el cierre en unos días.",Retención,True,3,indirecta,5-10
+T0207,"Por favor, ayúdenme con esto: La aplicación se cierra al abrir una pantalla; puedo usar la versión web. ¿Qué pasos de diagnóstico recomiendan?",Soporte técnico,False,3,explícita,2-02
+T0208,"La página se ve distinta, pero solo quiero saber cómo descargar mi comprobante.",Facturación,False,1,múltiple intención,1-02
+T0209,"hola, como pongo doble factor? no me han hackeado solo prevencion",Seguridad,False,1,coloquial,3-02
+T0210,"hola, la app se cierra pero x web entra, q hago pa arreglarlo",Soporte técnico,False,3,coloquial,2-02
+T0211,Buscamos condiciones especiales para adquirir el servicio y necesitamos hablar con ventas en unos días.,Ventas,True,3,indirecta,4-07
+T0212,Les escribo porque estoy listo para adquirir el servicio pronto y busco las instrucciones de compra.,Ventas,False,2,indirecta,4-09
+T0213,me quiero ir pero si pueden negociar mi plan llamen esta semana,Retención,True,3,coloquial,5-04
+T0214,"Por favor, ayúdenme con esto: ¿Cómo puedo identificar correos falsos de forma preventiva? No recibí ninguno sospechoso.",Seguridad,False,1,explícita,3-10
+T0215,"Por favor, ayúdenme con esto: Mi plan fue reactivado después de una baja y solicito que retención cierre la suscripción de nuevo esta semana; no hay cobros.",Retención,True,3,explícita,5-10
+T0216,"hola, en q paises venden? solo consulta",Ventas,False,1,coloquial,4-08
+T0217,Hola. Me robaron el teléfono desbloqueado y aparecen cambios de seguridad en curso; necesito bloquear el acceso ya.,Seguridad,True,5,explícita,3-05
+T0218,Mi consulta es la siguiente: Ya no necesito tantas funciones y quisiera cambiar a una suscripción inferior por mi cuenta.,Retención,False,2,indirecta,5-05
+T0219,Les escribo porque estoy por dejar el servicio y me gustaría que un trabajador revise una oferta de permanencia a medida.,Retención,True,3,indirecta,5-04
+T0220,no sale mi dscto en la factura revisenlo xfa esta semana,Facturación,True,3,coloquial,1-03
+T0221,"Recibí un aviso de acceso desconocido ayer, ya cerré la sesión y quiero una investigación hoy.",Seguridad,True,4,explícita,3-03
+T0222,"Me preocupa la privacidad, pero solo pregunto qué ocurre con mis datos después de cancelar.",Retención,False,1,múltiple intención,5-07
+T0223,Mi consulta es la siguiente: El comprobante contiene datos de facturación equivocados y necesito una nueva versión en unos días.,Facturación,True,3,indirecta,1-09
+T0224,Hola. Solicito que un vendedor me contacte para negociar una licencia empresarial esta semana.,Ventas,True,3,explícita,4-07
+T0225,"Por favor, ayúdenme con esto: ¿Cómo cambio el idioma de la aplicación? Funciona normalmente.",Soporte técnico,False,2,explícita,2-01
+T0226,"Hola. ¿Dónde desactivo la renovación automática? Quiero hacerlo antes de la próxima fecha, que no es hoy.",Retención,False,2,explícita,5-09
+T0227,"Les escribo porque el total del recibo no refleja la promoción aplicada; necesito que alguien revise el ajuste, sin prisa de hoy.",Facturación,True,3,indirecta,1-03
+T0228,q planes tienen pa empezar? solo estoy mirando,Ventas,False,1,coloquial,4-01
+T0229,no envia nada sale error y vence hoy revisenlo ya,Soporte técnico,True,4,coloquial,2-07
+T0230,Mi solicitud de baja sigue pendiente y hoy termina el plazo de renovación; necesito confirmación humana.,Retención,True,4,explícita,5-06
+T0231,Les escribo porque necesito una pausa especial que no está disponible en autoservicio y pido revisión en unos días.,Retención,True,3,indirecta,5-08
+T0232,Intenté cancelar varias veces y no funciona; solicito que un trabajador concrete la baja hoy antes de renovar.,Retención,True,4,explícita,5-02
+T0233,"Hola. Recibí un aviso de acceso desconocido ayer, ya cerré la sesión y quiero una investigación hoy.",Seguridad,True,4,explícita,3-03
+T0234,Mi consulta es la siguiente: No puedo finalizar la baja por autoservicio y la renovación es hoy; necesito que alguien la complete.,Retención,True,4,indirecta,5-02
+T0235,Les escribo porque quiero ver los menús en español y no encuentro dónde configurarlo.,Soporte técnico,False,2,indirecta,2-01
+T0236,Hola. ¿En qué países está disponible el producto para nuevos clientes? Es solo una consulta.,Ventas,False,1,explícita,4-08
+T0237,¿Cuándo se realizará el siguiente cobro de mi suscripción? No solicito cambiarla.,Facturación,False,2,explícita,1-10
+T0238,Buenos días. Mi solicitud de baja sigue pendiente y hoy termina el plazo de renovación; necesito confirmación humana.,Retención,True,4,explícita,5-06
+T0239,"hola, no envia nada sale error y vence hoy revisenlo ya",Soporte técnico,True,4,coloquial,2-07
+T0240,Me robaron el teléfono desbloqueado y aparecen cambios de seguridad en curso; necesito bloquear el acceso ya.,Seguridad,True,5,explícita,3-05
+T0241,Buenos días. ¿Cómo cancelo mi suscripción desde mi cuenta? No solicito que lo hagan por mí ni vence hoy.,Retención,False,2,explícita,5-01
+T0242,"hola, ya pague y sigo como moroso me cortan hoy revisen",Facturación,True,4,coloquial,1-05
+T0243,Quiero ver los menús en español y no encuentro dónde configurarlo.,Soporte técnico,False,2,indirecta,2-01
+T0244,Mi consulta es la siguiente: Veo sesiones desconocidas y operaciones que siguen ocurriendo sin mi autorización.,Seguridad,True,5,indirecta,3-01
+T0245,me robaron celu desbloqueado y cambian seguridad ahorita bloqueen,Seguridad,True,5,coloquial,3-05
+T0246,Alguien está entrando a mi cuenta sin permiso y está haciendo compras ahora; necesito intervención inmediata.,Seguridad,True,5,explícita,3-01
+T0247,"Buenos días. La devolución aprobada hace una semana aún no se acredita; pido investigar el estado, sin urgencia inmediata.",Facturación,True,3,explícita,1-07
+T0248,"quiero pausa especial 3 meses no sale opcion, revisen esta semana",Retención,True,3,coloquial,5-08
+T0249,exporta archivos vacios ya segui la guia revisen esta semana,Soporte técnico,True,3,coloquial,2-05
+T0250,Mi consulta es la siguiente: Las descargas siguen saliendo sin contenido tras probar las instrucciones; no necesito resolverlo hoy.,Soporte técnico,True,3,indirecta,2-05
+T0251,Les escribo porque una sesión que no reconozco fue cerrada; necesito que verifiquen hoy qué ocurrió.,Seguridad,True,4,indirecta,3-03
+T0252,Hola. ¿Puedo pausar mi plan durante unas futuras vacaciones? Solo quiero conocer las opciones.,Retención,False,1,explícita,5-03
+T0253,Prefiero que mi plan no se renueve solo; necesito saber dónde está el ajuste.,Retención,False,2,indirecta,5-09
+T0254,Hola. Mi plan fue reactivado después de una baja y solicito que retención cierre la suscripción de nuevo esta semana; no hay cobros.,Retención,True,3,explícita,5-10
+T0255,Hola. Mi solicitud de baja sigue pendiente y hoy termina el plazo de renovación; necesito confirmación humana.,Retención,True,4,explícita,5-06
+T0256,"También vi una promoción, pero solo quiero cambiar el idioma de la aplicación.",Soporte técnico,False,2,múltiple intención,2-01
+T0257,Quiero aprender a distinguir mensajes fraudulentos para estar preparado.,Seguridad,False,1,indirecta,3-10
+T0258,¿Cómo puedo bajar de plan antes de la próxima renovación? Solo necesito instrucciones.,Retención,False,2,explícita,5-05
+T0259,Hola. Mi cuenta no carga en ningún dispositivo y hoy debo completar un trámite; solicito que soporte investigue.,Soporte técnico,True,4,explícita,2-03
+T0260,Les escribo porque me llegó un mensaje sospechoso que no utilicé; quiero que revisen su origen sin urgencia inmediata.,Seguridad,True,3,indirecta,3-07
+T0261,La factura ya está pagada; el problema urgente de hoy es el error que impide enviar mis datos.,Soporte técnico,True,4,múltiple intención,2-07
+T0262,Hola. ¿Cómo se contrata el plan estándar desde la web? Quiero hacerlo en los próximos días.,Ventas,False,2,explícita,4-09
+T0263,Quiero que el próximo cobro use otra tarjeta; la fecha de pago aún está lejos.,Facturación,False,2,indirecta,1-04
+T0264,"hola, llego mail trucho no abri nada revisenlo esta semana",Seguridad,True,3,coloquial,3-07
+T0265,¿Cómo actualizo el método de pago para mi próxima factura? Todavía no vence.,Facturación,False,2,explícita,1-04
+T0266,¿Cómo cancelo mi suscripción desde mi cuenta? No solicito que lo hagan por mí ni vence hoy.,Retención,False,2,explícita,5-01
+T0267,Hola. ¿Qué ocurre con mis datos si cancelo el plan en el futuro? Solo quiero conocer la política.,Retención,False,1,explícita,5-07
+T0268,Estoy valorando dos modalidades de contratación y quiero conocer sus beneficios.,Ventas,False,2,indirecta,4-06
+T0269,Buenos días. ¿Cómo se contrata el plan estándar desde la web? Quiero hacerlo en los próximos días.,Ventas,False,2,explícita,4-09
+T0270,¿Dónde puedo descargar el comprobante de mi última compra? No hay ningún error en el cobro.,Facturación,False,1,explícita,1-02
+T0271,"Por favor, ayúdenme con esto: La página tarda al cargar, pero finalmente funciona; ¿qué ajustes puedo probar?",Soporte técnico,False,3,explícita,2-08
+T0272,Buenos días. ¿Existe una prueba gratuita para conocer el producto? No voy a contratar todavía.,Ventas,False,1,explícita,4-05
+T0273,"Les escribo porque una función en el móvil falla, aunque tengo acceso por navegador; busco pasos para probar.",Soporte técnico,False,3,indirecta,2-02
+T0274,"Por favor, ayúdenme con esto: Solicito que un vendedor me contacte para negociar una licencia empresarial esta semana.",Ventas,True,3,explícita,4-07
+T0275,"Hola. La devolución aprobada hace una semana aún no se acredita; pido investigar el estado, sin urgencia inmediata.",Facturación,True,3,explícita,1-07
+T0276,Hola. ¿Cómo reviso los dispositivos autorizados? No veo indicios de acceso indebido.,Seguridad,False,2,explícita,3-04
+T0277,Me llegó un mensaje sospechoso que no utilicé; quiero que revisen su origen sin urgencia inmediata.,Seguridad,True,3,indirecta,3-07
+T0278,Una sesión que no reconozco fue cerrada; necesito que verifiquen hoy qué ocurrió.,Seguridad,True,4,indirecta,3-03
+T0279,Buenos días. Necesito una cotización personalizada para 40 licencias esta semana; solicito contacto comercial.,Ventas,True,3,explícita,4-02
+T0280,Mi consulta es la siguiente: Estoy valorando dos modalidades de contratación y quiero conocer sus beneficios.,Ventas,False,2,indirecta,4-06
+T0281,"Vi cambios en los precios, pero mi duda es cómo activar notificaciones.",Soporte técnico,False,2,múltiple intención,2-06
+T0282,Buenos días. ¿Cómo cambio el idioma de la aplicación? Funciona normalmente.,Soporte técnico,False,2,explícita,2-01
+T0283,Necesito una cotización personalizada para 40 licencias esta semana; solicito contacto comercial.,Ventas,True,3,explícita,4-02
+T0284,Buenos días. ¿En qué países está disponible el producto para nuevos clientes? Es solo una consulta.,Ventas,False,1,explícita,4-08
+T0285,Me gustaría probar las funciones sin compromiso cuando tenga tiempo.,Ventas,False,1,indirecta,4-05
+T0286,me cierran compra hoy necesito cotizacion comercial ya,Ventas,True,4,coloquial,4-04
+T0287,Les escribo porque buscamos condiciones especiales para adquirir el servicio y necesitamos hablar con ventas en unos días.,Ventas,True,3,indirecta,4-07
+T0288,El comprobante contiene datos de facturación equivocados y necesito una nueva versión en unos días.,Facturación,True,3,indirecta,1-09
+T0289,"Hola. Detecté un cambio de correo que no autoricé, ya recuperé el acceso y pido que seguridad lo revise hoy.",Seguridad,True,4,explícita,3-09
+T0290,"Por favor, ayúdenme con esto: Me robaron el teléfono desbloqueado y aparecen cambios de seguridad en curso; necesito bloquear el acceso ya.",Seguridad,True,5,explícita,3-05
+T0291,"Les escribo porque me confirmaron un reintegro, pero todavía no aparece; quisiera una revisión en los próximos días.",Facturación,True,3,indirecta,1-07
+T0292,"Me confirmaron un reintegro, pero todavía no aparece; quisiera una revisión en los próximos días.",Facturación,True,3,indirecta,1-07
+T0293,Buenos días. ¿Cómo cierro las sesiones antiguas de mis dispositivos propios? No hay accesos extraños.,Seguridad,False,2,explícita,3-08
+T0294,"Por favor, ayúdenme con esto: ¿Puedo pausar mi plan durante unas futuras vacaciones? Solo quiero conocer las opciones.",Retención,False,1,explícita,5-03
+T0295,"hola, me robaron celu desbloqueado y cambian seguridad ahorita bloqueen",Seguridad,True,5,coloquial,3-05
+T0296,"Por favor, ayúdenme con esto: Pagué la factura, pero figura vencida y hoy necesito que reconcilien el pago para evitar suspensión.",Facturación,True,4,explícita,1-05
+T0297,no me deja dar baja y renueva hoy haganlo porfa,Retención,True,4,coloquial,5-02
+T0298,Les escribo porque quiero conocer la cobertura antes de considerar una futura compra.,Ventas,False,1,indirecta,4-08
+T0299,"Por favor, ayúdenme con esto: Mi cuenta no carga en ningún dispositivo y hoy debo completar un trámite; solicito que soporte investigue.",Soporte técnico,True,4,explícita,2-03
+T0300,"Me interesa otro plan, pero primero necesito que corrijan el descuento omitido en mi factura esta semana.",Facturación,True,3,múltiple intención,1-03
+T0301,Buenos días. Mi cuenta no carga en ningún dispositivo y hoy debo completar un trámite; solicito que soporte investigue.,Soporte técnico,True,4,explícita,2-03
+T0302,como activo notificaciones? la app va normal,Soporte técnico,False,2,coloquial,2-06
+T0303,Les escribo porque estoy valorando dos modalidades de contratación y quiero conocer sus beneficios.,Ventas,False,2,indirecta,4-06
+T0304,Necesito que un comercial emita una propuesta personalizada hoy porque vence nuestro plazo de compra.,Ventas,True,4,explícita,4-04
+T0305,"La app se cerró al pagar, pero mi problema urgente es que hoy figuran dos cobros del pedido.",Facturación,True,4,múltiple intención,1-01
+T0306,¿Qué características debe tener una contraseña segura? No tengo un incidente.,Seguridad,False,1,explícita,3-06
+T0307,Les escribo porque no puedo completar el envío por un fallo del sistema y el plazo termina hoy.,Soporte técnico,True,4,indirecta,2-07
+T0308,Mi consulta es la siguiente: Estoy comparando opciones para quizá contratar un servicio más adelante.,Ventas,False,1,indirecta,4-01
+T0309,Me cobraron dos veces la compra de hoy y necesito que revisen el cargo hoy mismo.,Facturación,True,4,explícita,1-01
+T0310,Hola. ¿Cómo cierro las sesiones antiguas de mis dispositivos propios? No hay accesos extraños.,Seguridad,False,2,explícita,3-08
+T0311,Mi consulta es la siguiente: Quisiera limpiar las sesiones de equipos que ya no uso por precaución.,Seguridad,False,2,indirecta,3-08
+T0312,Buenos días. Mi factura salió con un nombre incorrecto; solicito que emitan una corrección esta semana.,Facturación,True,3,explícita,1-09
+T0313,Hola. ¿Existe una guía para usar los atajos de teclado? Es una consulta de aprendizaje.,Soporte técnico,False,1,explícita,2-10
+T0314,tienen demo gratis? aun no comprare,Ventas,False,1,coloquial,4-05
+T0315,"Por favor, ayúdenme con esto: Solicito que un trabajador gestione la suspensión excepcional de mi plan durante tres meses; puedo esperar esta semana.",Retención,True,3,explícita,5-08
+T0316,La facturación será después; hoy necesito que ventas revise la condición personalizada de compra.,Ventas,True,4,múltiple intención,4-10
+T0317,"También me interesa la integración técnica, pero primero pido una cotización personalizada esta semana.",Ventas,True,3,múltiple intención,4-02
+T0318,Buenos días. ¿Cómo activo las notificaciones de la aplicación? No hay un fallo reportado.,Soporte técnico,False,2,explícita,2-06
+T0319,"Quiero entender por qué el desglose muestra un impuesto, sin disputar el importe.",Facturación,False,1,indirecta,1-06
+T0320,"La app tiene opciones nuevas, pero solo quiero consejos para una contraseña segura.",Seguridad,False,1,múltiple intención,3-06
+T0321,Hola. ¿Cuándo se realizará el siguiente cobro de mi suscripción? No solicito cambiarla.,Facturación,False,2,explícita,1-10
+T0322,Mi consulta es la siguiente: Busco recomendaciones preventivas para mejorar mi contraseña algún día.,Seguridad,False,1,indirecta,3-06
+T0323,Quiero negociar una alternativa personalizada para no cancelar mi suscripción; solicito hablar con retención esta semana.,Retención,True,3,explícita,5-04
+T0324,Hola. Me cobraron dos veces la compra de hoy y necesito que revisen el cargo hoy mismo.,Facturación,True,4,explícita,1-01
+T0325,También podría revisar un cobro después; ahora necesito confirmar la baja pendiente antes de renovar hoy.,Retención,True,4,múltiple intención,5-06
+T0326,Mi factura salió con un nombre incorrecto; solicito que emitan una corrección esta semana.,Facturación,True,3,explícita,1-09
+T0327,"Buenos días. Recibí un aviso de acceso desconocido ayer, ya cerré la sesión y quiero una investigación hoy.",Seguridad,True,4,explícita,3-03
+T0328,Hola. Quiero negociar una alternativa personalizada para no cancelar mi suscripción; solicito hablar con retención esta semana.,Retención,True,3,explícita,5-04
+T0329,"hola, me reactivaron el plan q ya di de baja sin cobros, cierrenlo esta semana",Retención,True,3,coloquial,5-10
+T0330,Les escribo porque pedí cerrar la suscripción y no hay confirmación; necesito que revisen la baja hoy.,Retención,True,4,indirecta,5-06
+T0331,"hola, el plan basico trae acceso x celu? quiero elegir pronto",Ventas,False,2,coloquial,4-03
+T0332,Quiero conocer los pasos para dejar el servicio en los próximos días.,Retención,False,2,indirecta,5-01
+T0333,Mi consulta es la siguiente: Estoy por dejar el servicio y me gustaría que un trabajador revise una oferta de permanencia a medida.,Retención,True,3,indirecta,5-04
+T0334,"hola, q impuesto sale en mi recibo? solo consulta",Facturación,False,1,coloquial,1-06
+T0335,Les escribo porque el mismo pedido aparece dos veces en mis movimientos de hoy; necesito recuperar el importe hoy.,Facturación,True,4,indirecta,1-01
+T0336,"Por favor, ayúdenme con esto: Detecté un cambio de correo que no autoricé, ya recuperé el acceso y pido que seguridad lo revise hoy.",Seguridad,True,4,explícita,3-09
+T0337,"hola, no entra en ningun lado necesito q soporte lo vea hoy",Soporte técnico,True,4,coloquial,2-03
+T0338,¿Cómo cierro las sesiones antiguas de mis dispositivos propios? No hay accesos extraños.,Seguridad,False,2,explícita,3-08
+T0339,Estoy actualizando el móvil; solo quiero instrucciones para revisar los dispositivos autorizados.,Seguridad,False,2,múltiple intención,3-04
+T0340,Les escribo porque quiero conocer los pasos para dejar el servicio en los próximos días.,Retención,False,2,indirecta,5-01
+T0341,Les escribo porque quiero aprender a navegar más rápido cuando tenga tiempo.,Soporte técnico,False,1,indirecta,2-10
+T0342,hay guia d atajos? solo quiero aprender,Soporte técnico,False,1,coloquial,2-10
+T0343,Buenos días. ¿Cómo actualizo el método de pago para mi próxima factura? Todavía no vence.,Facturación,False,2,explícita,1-04
+T0344,Les escribo porque estoy comparando opciones para quizá contratar un servicio más adelante.,Ventas,False,1,indirecta,4-01
+T0345,como quito renovacion automatica? no vence hoy,Retención,False,2,coloquial,5-09
+T0346,"hola, pedi baja y nada, hoy renueva necesito q confirmen",Retención,True,4,coloquial,5-06
+T0347,"Vi otra oferta, pero solo quiero saber si puedo pausar la suscripción durante vacaciones.",Retención,False,1,múltiple intención,5-03
+T0348,"hola, como veo mis facturas antiguas? nada raro con cobros",Facturación,False,2,coloquial,1-08
+T0349,"Mi consulta es la siguiente: Quiero entender por qué el desglose muestra un impuesto, sin disputar el importe.",Facturación,False,1,indirecta,1-06
+T0350,"El total del recibo no refleja la promoción aplicada; necesito que alguien revise el ajuste, sin prisa de hoy.",Facturación,True,3,indirecta,1-03
+T0351,Mi consulta es la siguiente: Tengo el comprobante de pago y el portal sigue mostrando deuda; necesito resolverlo hoy.,Facturación,True,4,indirecta,1-05
+T0352,Buenos días. ¿Qué características debe tener una contraseña segura? No tengo un incidente.,Seguridad,False,1,explícita,3-06
+T0353,"Reporté un correo de phishing, no abrí el enlace y solicito que el equipo de seguridad lo investigue esta semana.",Seguridad,True,3,explícita,3-07
+T0354,Necesito saber cómo consultar el historial de facturas del último año; no hay cargos en disputa.,Facturación,False,2,explícita,1-08
+T0355,Mi consulta es la siguiente: Estoy listo para adquirir el servicio pronto y busco las instrucciones de compra.,Ventas,False,2,indirecta,4-09
+T0356,se puede pausar el plan? solo mirando pa vacaciones,Retención,False,1,coloquial,5-03
+T0357,Veo sesiones desconocidas y operaciones que siguen ocurriendo sin mi autorización.,Seguridad,True,5,indirecta,3-01
+T0358,"hola, como se si un correo es falso? es solo pa aprender",Seguridad,False,1,coloquial,3-10
+T0359,"También quiero saber el precio de otro plan, pero primero deseo aprender a activar el segundo factor.",Seguridad,False,1,múltiple intención,3-02
+T0360,Vi ofertas por internet; solo busco consejos preventivos para distinguir correos falsos.,Seguridad,False,1,múltiple intención,3-10
+T0361,Antes de comprar otro teléfono quisiera conocer los requisitos técnicos de la app.,Soporte técnico,False,1,indirecta,2-04
+T0362,Les escribo porque quisiera limpiar las sesiones de equipos que ya no uso por precaución.,Seguridad,False,2,indirecta,3-08
+T0363,Necesito una pausa especial que no está disponible en autoservicio y pido revisión en unos días.,Retención,True,3,indirecta,5-08
+T0364,"Mi consulta es la siguiente: Ningún navegador ni equipo me permite acceder por error del servicio, y lo necesito hoy.",Soporte técnico,True,4,indirecta,2-03
+T0365,Buenos días. Mi plan fue reactivado después de una baja y solicito que retención cierre la suscripción de nuevo esta semana; no hay cobros.,Retención,True,3,explícita,5-10
+T0366,Hola. ¿Cómo puedo bajar de plan antes de la próxima renovación? Solo necesito instrucciones.,Retención,False,2,explícita,5-05
+T0367,"Por favor, ayúdenme con esto: Necesito saber cómo consultar el historial de facturas del último año; no hay cargos en disputa.",Facturación,False,2,explícita,1-08
+T0368,Quisiera comprobar qué equipos tienen permiso antes de cambiar mi teléfono.,Seguridad,False,2,indirecta,3-04
+T0369,Uso varios equipos; por ahora solo quiero saber si el plan básico incluye acceso móvil.,Ventas,False,2,múltiple intención,4-03
+T0370,Buenos días. Alguien está entrando a mi cuenta sin permiso y está haciendo compras ahora; necesito intervención inmediata.,Seguridad,True,5,explícita,3-01
+T0371,Les escribo porque busco recomendaciones preventivas para mejorar mi contraseña algún día.,Seguridad,False,1,indirecta,3-06
+T0372,Les escribo porque el presupuesto de nuestra compra se cierra hoy y requerimos una oferta formal a medida.,Ventas,True,4,indirecta,4-04
+T0373,Mi consulta es la siguiente: Quiero conocer la cobertura antes de considerar una futura compra.,Ventas,False,1,indirecta,4-08
+T0374,¿Cómo se contrata el plan estándar desde la web? Quiero hacerlo en los próximos días.,Ventas,False,2,explícita,4-09
+T0375,q me llame un vendedor pa negociar licencia esta semana,Ventas,True,3,coloquial,4-07
+T0376,¿Cómo puedo identificar correos falsos de forma preventiva? No recibí ninguno sospechoso.,Seguridad,False,1,explícita,3-10
+T0377,"hola, como pongo la app en español? funciona bien",Soporte técnico,False,2,coloquial,2-01
+T0378,"Por favor, ayúdenme con esto: ¿Cómo actualizo el método de pago para mi próxima factura? Todavía no vence.",Facturación,False,2,explícita,1-04
+T0379,q version de android pide la app? es para despues,Soporte técnico,False,1,coloquial,2-04
+T0380,Les escribo porque veo sesiones desconocidas y operaciones que siguen ocurriendo sin mi autorización.,Seguridad,True,5,indirecta,3-01
+T0381,Hola. El servicio muestra un error permanente al enviar mis datos y vence el plazo hoy; necesito revisión técnica.,Soporte técnico,True,4,explícita,2-07
+T0382,"Buenos días. ¿Dónde desactivo la renovación automática? Quiero hacerlo antes de la próxima fecha, que no es hoy.",Retención,False,2,explícita,5-09
+T0383,"la app se cierra pero x web entra, q hago pa arreglarlo",Soporte técnico,False,3,coloquial,2-02
+T0384,"hola, no sale mi dscto en la factura revisenlo xfa esta semana",Facturación,True,3,coloquial,1-03
+T0385,Mi consulta es la siguiente: No puedo completar el envío por un fallo del sistema y el plazo termina hoy.,Soporte técnico,True,4,indirecta,2-07
+T0386,¿Qué diferencia hay entre el plan mensual y el anual? No tengo una suscripción actualmente.,Ventas,False,2,explícita,4-06
+T0387,si algun dia cancelo q pasa con mis datos?,Retención,False,1,coloquial,5-07
+T0388,Les escribo porque recuperé mi cuenta tras una modificación que no hice; necesito investigar el incidente hoy.,Seguridad,True,4,indirecta,3-09
+T0389,Buenos días. ¿Qué diferencia hay entre el plan mensual y el anual? No tengo una suscripción actualmente.,Ventas,False,2,explícita,4-06
+T0390,El pago no es el problema: no hay cargos nuevos; quiero que revisen y cierren la suscripción reactivada.,Retención,True,3,múltiple intención,5-10
+T0391,"hola, q version de android pide la app? es para despues",Soporte técnico,False,1,coloquial,2-04
+T0392,"Por favor, ayúdenme con esto: ¿Qué ocurre con mis datos si cancelo el plan en el futuro? Solo quiero conocer la política.",Retención,False,1,explícita,5-07
+T0393,Mi consulta es la siguiente: Quisiera comprobar qué equipos tienen permiso antes de cambiar mi teléfono.,Seguridad,False,2,indirecta,3-04
+T0394,"La app funciona, pero quiero saber cómo cancelar mi suscripción por mi cuenta.",Retención,False,2,múltiple intención,5-01
+T0395,"Aunque había cancelado, sigo figurando como suscriptor; necesito que alguien revise el cierre en unos días.",Retención,True,3,indirecta,5-10
+T0396,"hola, me quiero ir pero si pueden negociar mi plan llamen esta semana",Retención,True,3,coloquial,5-04
+T0397,"Por favor, ayúdenme con esto: ¿Cómo cierro las sesiones antiguas de mis dispositivos propios? No hay accesos extraños.",Seguridad,False,2,explícita,3-08
+T0398,mi boleta salio mal con otro nombre corrijanla porfa,Facturación,True,3,coloquial,1-09
+T0399,Hola. Intenté cancelar varias veces y no funciona; solicito que un trabajador concrete la baja hoy antes de renovar.,Retención,True,4,explícita,5-02
+T0400,Hola. Necesito una cotización personalizada para 40 licencias esta semana; solicito contacto comercial.,Ventas,True,3,explícita,4-02
+T0401,Mi consulta es la siguiente: Quiero que el próximo cobro use otra tarjeta; la fecha de pago aún está lejos.,Facturación,False,2,indirecta,1-04
+T0402,Hola. Necesito que un comercial emita una propuesta personalizada hoy porque vence nuestro plazo de compra.,Ventas,True,4,explícita,4-04
+T0403,No solicito cancelar nada; solo quiero saber si hay una prueba gratuita.,Ventas,False,1,múltiple intención,4-05
+T0404,Solicito que un trabajador gestione la suspensión excepcional de mi plan durante tres meses; puedo esperar esta semana.,Retención,True,3,explícita,5-08
+T0405,Mi consulta es la siguiente: Antes de comprar otro teléfono quisiera conocer los requisitos técnicos de la app.,Soporte técnico,False,1,indirecta,2-04
+T0406,"Por favor, ayúdenme con esto: ¿Existe una prueba gratuita para conocer el producto? No voy a contratar todavía.",Ventas,False,1,explícita,4-05
+T0407,como pongo la app en español? funciona bien,Soporte técnico,False,2,coloquial,2-01
+T0408,Hola. Los datos sincronizados no aparecen en el segundo equipo pese a reinstalar; solicito una revisión no urgente.,Soporte técnico,True,3,explícita,2-09
+T0409,La compra fue correcta; necesito investigar por qué no llegan los datos al segundo equipo.,Soporte técnico,True,3,múltiple intención,2-09
+T0410,"Por favor, ayúdenme con esto: Mi factura salió con un nombre incorrecto; solicito que emitan una corrección esta semana.",Facturación,True,3,explícita,1-09
+T0411,"Mi consulta es la siguiente: Tras probar la guía, la sincronización sigue incompleta; necesito que soporte la revise en unos días.",Soporte técnico,True,3,indirecta,2-09
+T0412,Les escribo porque antes de elegir una suscripción quisiera saber si funciona desde el teléfono.,Ventas,False,2,indirecta,4-03
+T0413,Buenos días. ¿Cómo reviso los dispositivos autorizados? No veo indicios de acceso indebido.,Seguridad,False,2,explícita,3-04
+T0414,Pedí cerrar la suscripción y no hay confirmación; necesito que revisen la baja hoy.,Retención,True,4,indirecta,5-06
+T0415,como bajo de plan pa la otra renovacion?,Retención,False,2,coloquial,5-05
+T0416,Hola. ¿Qué impuestos están incluidos en el precio de la factura? Solo necesito información.,Facturación,False,1,explícita,1-06
+T0417,"hola, quiero pausa especial 3 meses no sale opcion, revisen esta semana",Retención,True,3,coloquial,5-08
+T0418,Ya no necesito tantas funciones y quisiera cambiar a una suscripción inferior por mi cuenta.,Retención,False,2,indirecta,5-05
+T0419,"hola, exporta archivos vacios ya segui la guia revisen esta semana",Soporte técnico,True,3,coloquial,2-05
+T0420,Les escribo porque nuestro plazo de adquisición termina hoy y falta negociar una condición especial con un comercial.,Ventas,True,4,indirecta,4-10
+T0421,"Mi consulta es la siguiente: Una función en el móvil falla, aunque tengo acceso por navegador; busco pasos para probar.",Soporte técnico,False,3,indirecta,2-02
+T0422,"hola, me cierran compra hoy necesito cotizacion comercial ya",Ventas,True,4,coloquial,4-04
+T0423,"Por favor, ayúdenme con esto: El descuento prometido no figura en mi factura y solicito una corrección; puedo esperar unos días.",Facturación,True,3,explícita,1-03
+T0424,Les escribo porque quiero que el próximo cobro use otra tarjeta; la fecha de pago aún está lejos.,Facturación,False,2,indirecta,1-04
+T0425,Solicito que un vendedor me contacte para negociar una licencia empresarial esta semana.,Ventas,True,3,explícita,4-07
+T0426,"hola, cuando me cobran otra vez? no quiero cambiar nada",Facturación,False,2,coloquial,1-10
+T0427,Les escribo porque quiero aprender a distinguir mensajes fraudulentos para estar preparado.,Seguridad,False,1,indirecta,3-10
+T0428,"Les escribo porque tras probar la guía, la sincronización sigue incompleta; necesito que soporte la revise en unos días.",Soporte técnico,True,3,indirecta,2-09
+T0429,Mi consulta es la siguiente: Estamos evaluando una compra grupal y necesitamos una propuesta a medida en unos días.,Ventas,True,3,indirecta,4-02
+T0430,Hola. ¿El plan básico incluye acceso móvil? Quiero decidir en los próximos días.,Ventas,False,2,explícita,4-03
+T0431,Quizá deje de usar el servicio un tiempo; busco información sobre suspensión temporal.,Retención,False,1,indirecta,5-03
+T0432,¿Cómo activo las notificaciones de la aplicación? No hay un fallo reportado.,Soporte técnico,False,2,explícita,2-06
+T0433,"Buenos días. Detecté un cambio de correo que no autoricé, ya recuperé el acceso y pido que seguridad lo revise hoy.",Seguridad,True,4,explícita,3-09
+T0434,"Pagué la factura, pero figura vencida y hoy necesito que reconcilien el pago para evitar suspensión.",Facturación,True,4,explícita,1-05
+T0435,"Por favor, ayúdenme con esto: ¿Existe una guía para usar los atajos de teclado? Es una consulta de aprendizaje.",Soporte técnico,False,1,explícita,2-10
+T0436,"Por favor, ayúdenme con esto: La devolución aprobada hace una semana aún no se acredita; pido investigar el estado, sin urgencia inmediata.",Facturación,True,3,explícita,1-07
+T0437,Quisiera limpiar las sesiones de equipos que ya no uso por precaución.,Seguridad,False,2,indirecta,3-08
+T0438,Les escribo porque quisiera comprobar qué equipos tienen permiso antes de cambiar mi teléfono.,Seguridad,False,2,indirecta,3-04
+T0439,"Por favor, ayúdenme con esto: ¿En qué países está disponible el producto para nuevos clientes? Es solo una consulta.",Ventas,False,1,explícita,4-08
+T0440,Buenos días. El descuento prometido no figura en mi factura y solicito una corrección; puedo esperar unos días.,Facturación,True,3,explícita,1-03
+T0441,"Por favor, ayúdenme con esto: Intenté cancelar varias veces y no funciona; solicito que un trabajador concrete la baja hoy antes de renovar.",Retención,True,4,explícita,5-02
+T0442,Les escribo porque antes de comprar otro teléfono quisiera conocer los requisitos técnicos de la app.,Soporte técnico,False,1,indirecta,2-04
+T0443,No tengo problemas de soporte; quiero conocer los planes disponibles antes de contratar.,Ventas,False,1,múltiple intención,4-01
+T0444,"Mi consulta es la siguiente: Puedo terminar las tareas, aunque la navegación está lenta; busco recomendaciones.",Soporte técnico,False,3,indirecta,2-08
+T0445,"Por favor, ayúdenme con esto: Quiero negociar una alternativa personalizada para no cancelar mi suscripción; solicito hablar con retención esta semana.",Retención,True,3,explícita,5-04
+T0446,"Por favor, ayúdenme con esto: Los datos sincronizados no aparecen en el segundo equipo pese a reinstalar; solicito una revisión no urgente.",Soporte técnico,True,3,explícita,2-09
+T0447,"No puedo usar algunas funciones, pero necesito que hoy validen mi pago registrado como impago.",Facturación,True,4,múltiple intención,1-05
+T0448,Quiero aprender a navegar más rápido cuando tenga tiempo.,Soporte técnico,False,1,indirecta,2-10
+T0449,"¿Dónde desactivo la renovación automática? Quiero hacerlo antes de la próxima fecha, que no es hoy.",Retención,False,2,explícita,5-09
+T0450,Mi plan fue reactivado después de una baja y solicito que retención cierre la suscripción de nuevo esta semana; no hay cobros.,Retención,True,3,explícita,5-10
+T0451,"Buenos días. La página tarda al cargar, pero finalmente funciona; ¿qué ajustes puedo probar?",Soporte técnico,False,3,explícita,2-08
+T0452,Hoy tenemos que aprobar una compra empresarial y necesitamos que ventas revise una condición contractual personalizada.,Ventas,True,4,explícita,4-10
+T0453,La aplicación se cierra al abrir una pantalla; puedo usar la versión web. ¿Qué pasos de diagnóstico recomiendan?,Soporte técnico,False,3,explícita,2-02
+T0454,Estoy evaluando cancelar dentro de unos meses; por ahora solo quiero ver mi historial de facturas.,Facturación,False,2,múltiple intención,1-08
+T0455,Me gustaría saber cómo se conservan mis datos cuando eventualmente deje el servicio.,Retención,False,1,indirecta,5-07
+T0456,"Puedo terminar las tareas, aunque la navegación está lenta; busco recomendaciones.",Soporte técnico,False,3,indirecta,2-08
+T0457,"Por favor, ayúdenme con esto: ¿Dónde desactivo la renovación automática? Quiero hacerlo antes de la próxima fecha, que no es hoy.",Retención,False,2,explícita,5-09
+T0458,q conviene mensual o anual? aun no tengo plan,Ventas,False,2,coloquial,4-06
+T0459,Hola. Mi factura salió con un nombre incorrecto; solicito que emitan una corrección esta semana.,Facturación,True,3,explícita,1-09
+T0460,Buenos días. Intenté cancelar varias veces y no funciona; solicito que un trabajador concrete la baja hoy antes de renovar.,Retención,True,4,explícita,5-02
+T0461,"hola, como contrato el plan normal x web? sera estos dias",Ventas,False,2,coloquial,4-09
+T0462,"Por favor, ayúdenme con esto: Me cobraron dos veces la compra de hoy y necesito que revisen el cargo hoy mismo.",Facturación,True,4,explícita,1-01
+T0463,Les escribo porque ya no necesito tantas funciones y quisiera cambiar a una suscripción inferior por mi cuenta.,Retención,False,2,indirecta,5-05
+T0464,No puedo finalizar la baja por autoservicio y la renovación es hoy; necesito que alguien la complete.,Retención,True,4,indirecta,5-02
+T0465,Buenos días. Una función de exportación produce archivos vacíos incluso después de seguir la guía; solicito investigar esta semana.,Soporte técnico,True,3,explícita,2-05
+T0466,Hola. ¿Qué planes ofrecen para una persona que todavía no tiene cuenta? Solo quiero información.,Ventas,False,1,explícita,4-01
+T0467,"La aplicación funciona, pero mi solicitud urgente de hoy es revisar el acceso desconocido que ya cerré.",Seguridad,True,4,múltiple intención,3-03
+T0468,Buenos días. La aplicación se cierra al abrir una pantalla; puedo usar la versión web. ¿Qué pasos de diagnóstico recomiendan?,Soporte técnico,False,3,explícita,2-02
+T0469,Quiero reforzar la protección de mi cuenta para el futuro.,Seguridad,False,1,indirecta,3-02
+T0470,Mi consulta es la siguiente: Prefiero que mi plan no se renueve solo; necesito saber dónde está el ajuste.,Retención,False,2,indirecta,5-09
+T0471,Vi una noticia técnica; mi consulta es comparar los planes mensual y anual antes de comprar.,Ventas,False,2,múltiple intención,4-06
+T0472,Buenos días. Necesito que un comercial emita una propuesta personalizada hoy porque vence nuestro plazo de compra.,Ventas,True,4,explícita,4-04
+T0473,Mi consulta es la siguiente: Buscamos condiciones especiales para adquirir el servicio y necesitamos hablar con ventas en unos días.,Ventas,True,3,indirecta,4-07
+T0474,Hola. ¿Cómo cambio el idioma de la aplicación? Funciona normalmente.,Soporte técnico,False,2,explícita,2-01
+T0475,"cambiaron mi correo sin mi permiso ya recupere, revisen hoy",Seguridad,True,4,coloquial,3-09
+T0476,"Por favor, ayúdenme con esto: ¿Dónde puedo descargar el comprobante de mi última compra? No hay ningún error en el cobro.",Facturación,False,1,explícita,1-02
+T0477,"hola, q planes tienen pa empezar? solo estoy mirando",Ventas,False,1,coloquial,4-01
+T0478,"hola, q clave es mas segura? no paso nada",Seguridad,False,1,coloquial,3-06
+T0479,"Mi factura está bien; necesito ayuda para diagnosticar el fallo del móvil, mientras uso la web.",Soporte técnico,False,3,múltiple intención,2-02
+T0480,Hola. La aplicación se cierra al abrir una pantalla; puedo usar la versión web. ¿Qué pasos de diagnóstico recomiendan?,Soporte técnico,False,3,explícita,2-02
+T0481,ya pague y sigo como moroso me cortan hoy revisen,Facturación,True,4,coloquial,1-05
+T0482,"Les escribo porque quisiera guardar una copia del recibo para mis archivos, cuando sea posible.",Facturación,False,1,indirecta,1-02
+T0483,"Mi consulta es la siguiente: Quisiera guardar una copia del recibo para mis archivos, cuando sea posible.",Facturación,False,1,indirecta,1-02
+T0484,Mi consulta es la siguiente: Quiero reforzar la protección de mi cuenta para el futuro.,Seguridad,False,1,indirecta,3-02
+T0485,Buenos días. ¿Qué planes ofrecen para una persona que todavía no tiene cuenta? Solo quiero información.,Ventas,False,1,explícita,4-01
+T0486,Tengo el comprobante de pago y el portal sigue mostrando deuda; necesito resolverlo hoy.,Facturación,True,4,indirecta,1-05
+T0487,Cambié de plan hace poco; solo necesito instrucciones para cerrar mis sesiones antiguas.,Seguridad,False,2,múltiple intención,3-08
+T0488,Mi consulta es la siguiente: Pedí cerrar la suscripción y no hay confirmación; necesito que revisen la baja hoy.,Retención,True,4,indirecta,5-06
+T0489,"Mi consulta es la siguiente: Aunque había cancelado, sigo figurando como suscriptor; necesito que alguien revise el cierre en unos días.",Retención,True,3,indirecta,5-10
+T0490,Mi consulta es la siguiente: Me gustaría probar las funciones sin compromiso cuando tenga tiempo.,Ventas,False,1,indirecta,4-05
+T0491,Buenos días. ¿Qué impuestos están incluidos en el precio de la factura? Solo necesito información.,Facturación,False,1,explícita,1-06
+T0492,en q paises venden? solo consulta,Ventas,False,1,coloquial,4-08
+T0493,Hola. Necesito saber cómo consultar el historial de facturas del último año; no hay cargos en disputa.,Facturación,False,2,explícita,1-08
+T0494,"Una función en el móvil falla, aunque tengo acceso por navegador; busco pasos para probar.",Soporte técnico,False,3,indirecta,2-02
+T0495,"Les escribo porque ningún navegador ni equipo me permite acceder por error del servicio, y lo necesito hoy.",Soporte técnico,True,4,indirecta,2-03
+T0496,Una función de exportación produce archivos vacíos incluso después de seguir la guía; solicito investigar esta semana.,Soporte técnico,True,3,explícita,2-05
+T0497,No he realizado ningún pago; quiero saber dónde puedo contratar el producto.,Ventas,False,1,múltiple intención,4-08
+T0498,Buenos días. ¿Dónde puedo descargar el comprobante de mi última compra? No hay ningún error en el cobro.,Facturación,False,1,explícita,1-02
+T0499,q impuesto sale en mi recibo? solo consulta,Facturación,False,1,coloquial,1-06
+T0500,el plan basico trae acceso x celu? quiero elegir pronto,Ventas,False,2,coloquial,4-03
